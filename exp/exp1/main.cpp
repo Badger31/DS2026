@@ -188,7 +188,7 @@ void interactive() {
 
 int main() {
     demoSamples();
-    //runFile("exp/exp1/data/expressions.txt");
+    runFile("exp/exp1/data/expressions.txt");
     interactive();
     return 0;
 }
